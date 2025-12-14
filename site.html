@@ -1,0 +1,189 @@
+	<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translate - Multi Language Translate</title>
+	 <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🚀 Translate</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+                <li><a href="#" onclick="showPage('services')">Services</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                <li><div id="google_translate_element"></div></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <h1>Welcome to Website</h1>
+                <p>Easily access our website in multiple languages.</p>
+                <button class="cta-button" onclick="showPage('contact')">Get Started</button>
+            </section>
+
+            <section class="features">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3>Innovation</h3>
+                        <p>Cutting-edge technology solutions that drive your business forward with creative thinking and advanced methodologies.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Precision</h3>
+                        <p>Accurate and reliable services tailored to meet your specific needs with attention to every detail.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Global Reach</h3>
+                        <p>Connect with audiences worldwide through our multilingual platform and international expertise.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Fast Delivery</h3>
+                        <p>Quick turnaround times without compromising quality, ensuring your projects stay on schedule.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Secure</h3>
+                        <p>Enterprise-grade security measures to protect your data and maintain confidentiality at all times.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>Mobile First</h3>
+                        <p>Responsive designs that work seamlessly across all devices, from smartphones to desktops.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <div class="about-content">
+                <div class="about-hero">
+                    <h1>About TechVision</h1>
+                    <p style="font-size: 1.2rem; color: #666; margin-top: 1rem;">We are a team of passionate innovators dedicated to transforming businesses through technology. Founded in 2020, TechVision has grown to become a trusted partner for companies seeking digital transformation.</p>
+                </div>
+
+                <h2 style="text-align: center; color: #667eea; margin-bottom: 2rem;">Our Mission</h2>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 4rem; font-size: 1.1rem; color: #666;">To empower businesses with innovative technology solutions that drive growth, efficiency, and success in the digital age. We believe in creating lasting partnerships built on trust, quality, and results.</p>
+
+              
+            </div>
+        </div>
+
+        <!-- Services Page -->
+        <div id="services" class="page">
+            <div class="services-content">
+                <h1 style="text-align: center; color: #667eea; margin-bottom: 3rem; font-size: 2.5rem;">Our Services</h1>
+
+                <div class="service-item">
+                    <div class="service-icon">🖥️</div>
+                    <div class="service-details">
+                        <h3>Web Development</h3>
+                        <p>Custom websites and web applications built with the latest technologies. From simple landing pages to complex enterprise solutions, we deliver responsive, fast, and secure web experiences that engage your users and drive conversions.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon">📱</div>
+                    <div class="service-details">
+                        <h3>Mobile App Development</h3>
+                        <p>Native and cross-platform mobile applications for iOS and Android. We create intuitive, feature-rich apps that provide seamless user experiences and help you connect with your customers on the go.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon">☁️</div>
+                    <div class="service-details">
+                        <h3>Cloud Solutions</h3>
+                        <p>Scalable cloud infrastructure and migration services. We help you leverage the power of cloud computing with AWS, Azure, and Google Cloud to reduce costs, improve performance, and ensure business continuity.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon">🤖</div>
+                    <div class="service-details">
+                        <h3>AI & Machine Learning</h3>
+                        <p>Intelligent solutions powered by artificial intelligence and machine learning. From predictive analytics to natural language processing, we implement AI technologies that give you a competitive edge.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon">🔐</div>
+                    <div class="service-details">
+                        <h3>Cybersecurity</h3>
+                        <p>Comprehensive security solutions to protect your digital assets. We conduct security audits, implement robust protection measures, and provide ongoing monitoring to keep your business safe from threats.</p>
+                    </div>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon">📊</div>
+                    <div class="service-details">
+                        <h3>Digital Consulting</h3>
+                        <p>Strategic guidance for your digital transformation journey. Our experts analyze your business needs, identify opportunities, and create roadmaps that align technology with your business objectives.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact" class="page">
+            <div class="contact-content">
+                <h1 style="text-align: center; color: #667eea; margin-bottom: 2rem; font-size: 2.5rem;">Contact Us</h1>
+                <p style="text-align: center; margin-bottom: 3rem; font-size: 1.1rem; color: #666;">Have a question or want to work together? Get in touch with us!</p>
+
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="How can we help?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Tell us more about your project..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                  
+                    <div class="contact-info-item">
+                        <strong>📍 Address:</strong> Dehradun Uttarakhand 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p> Powered by aman gitthub</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="translation.js"></script>
+
+
+    <!-- <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> -->
+
+</body>
+</html>
